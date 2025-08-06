@@ -1,8 +1,8 @@
 # My Github Practice
 
 ## Contributors
-Facilitator
+**Facilitator**
 [Mubaraq](github.com/mubarraqqq)
 
-** Fatima Baraya **
+**Fatima Baraya**
 [Fatima](https://github.com/teemabaraya-cell/)
